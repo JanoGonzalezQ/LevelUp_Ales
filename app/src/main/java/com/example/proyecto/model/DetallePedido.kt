@@ -5,6 +5,7 @@ import androidx.room.Entity
 @Entity("detallePedido",
     primaryKeys = ["pedidoId","productoId"]
 )
+
 data class DetallePedido (
     val pedidoId:Int,
     val productoId:Int,
